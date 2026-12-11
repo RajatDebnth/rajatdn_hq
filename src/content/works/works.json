@@ -1,5 +1,59 @@
 [
   {
+    "id": "citewise",
+    "title": "Citewise — Company Knowledge & SOP Assistant",
+    "category": "AI and Automation",
+    "subtitle": "Multi-Tenant Cited RAG",
+    "link": "https://citewise-3ip.pages.dev/",
+    "linkType": "demo",
+    "previewType": "citewise",
+    "popup": {
+      "oneLiner": "A multi-tenant retrieval-augmented generation (RAG) application that ingests company handbooks, travel policies, and SOPs (PDF, DOCX, TXT) and delivers grounded answers backed by exact PostgreSQL-verified citations.",
+      "problem": "Teams lose hours searching scattered internal SOPs, while generic chatbots fabricate answers or risk cross-tenant leaks. Citewise enforces strict workspace isolation and blocks ungrounded responses below a 0.50 similarity threshold.",
+      "workflow": [
+        {
+          "step": "1",
+          "title": "Streamed Ingestion",
+          "desc": "Validates PDF/DOCX/TXT uploads (magic bytes, 10 MB cap), queues background parsing, and caches 768-dim Gemini embeddings by content hash."
+        },
+        {
+          "step": "2",
+          "title": "Multi-Tenant Retrieval",
+          "desc": "Queries pgvector scoped strictly by workspace_id with a 0.50 similarity gate that returns a safe fallback instead of hallucinating."
+        },
+        {
+          "step": "3",
+          "title": "Cited Synthesis",
+          "desc": "Prompts Gemini 2.5 Flash using <sources> tags and attaches verified [1], [2] citations directly from PostgreSQL metadata."
+        }
+      ],
+      "techStack": [
+        "FastAPI (Python 3.12+)",
+        "React 18 & TypeScript",
+        "Supabase (PostgreSQL 17 + pgvector)",
+        "Gemini 2.5 Flash",
+        "Cloudflare Pages & Render"
+      ],
+      "highlights": [
+        "0.50 similarity retrieval gate returning a deterministic fallback before calling the LLM",
+        "Strict workspace_id tenant isolation returning HTTP 404 to non-members to avoid leakage",
+        "Read-only public demo workspace with synthetic Acme Corp SOPs and 15/day IP-hash quotas"
+      ],
+      "ctas": [
+        {
+          "label": "Live Web App",
+          "url": "https://citewise-3ip.pages.dev/",
+          "type": "demo"
+        },
+        {
+          "label": "GitHub Repo",
+          "url": "https://github.com/RajatDebnth/Citewise",
+          "type": "github"
+        }
+      ]
+    }
+  },
+  {
     "id": "ai-news-assistant",
     "title": "Automated Daily AI News Assistant",
     "category": "AI and Automation",

@@ -157,6 +157,35 @@ function CardPreviewMedia({ type }: { type?: WorkItem["previewType"] }) {
     );
   }
 
+  if (type === "citewise") {
+    return (
+      <div className="relative w-full h-full bg-gradient-to-br from-[#0b1120] via-[#111a2e] to-[#172542] border border-slate-800/80 p-3.5 flex flex-col justify-center text-left text-white shadow-xs">
+        <div className="flex items-center justify-between gap-2">
+          <span className="font-mono text-[0.5625rem] font-semibold text-sky-300 uppercase tracking-widest">
+            Multi-Tenant RAG
+          </span>
+          <span className="rounded-full bg-emerald-950/80 border border-emerald-500/40 px-1.5 py-0.2 font-mono text-[0.5rem] font-bold text-emerald-300">
+            0.50 Gate
+          </span>
+        </div>
+        <h4 className="mt-1 text-base sm:text-lg font-black tracking-tight text-white leading-tight">
+          Citewise
+        </h4>
+        <p className="mt-0.5 text-[0.625rem] text-slate-300 leading-snug">
+          Company Knowledge &amp; SOP Assistant
+        </p>
+        <div className="mt-2 flex items-center gap-1.5 flex-wrap">
+          <span className="rounded bg-white/10 px-1.5 py-0.5 font-mono text-[0.5625rem] text-sky-100">
+            pgvector
+          </span>
+          <span className="rounded bg-white/10 px-1.5 py-0.5 font-mono text-[0.5625rem] text-sky-100">
+            Verified Citations
+          </span>
+        </div>
+      </div>
+    );
+  }
+
   if (type === "news-assistant") {
     return (
       <div className="relative w-full h-full bg-gradient-to-br from-[#0c1824] via-[#102436] to-[#1e3a5f] p-3.5 flex flex-col justify-center text-left text-white shadow-xs">

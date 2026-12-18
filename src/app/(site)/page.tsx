@@ -10,7 +10,7 @@ import { getPublishedArticles } from "@/lib/content/blog";
 import { createPageMetadata } from "@/lib/metadata/create-page-metadata";
 import { createWebPageStructuredData } from "@/lib/seo/structured-data";
 
-const homepageDescription = "Rajat Debnath is an AI Engineer building AI products, software, websites and automations that turn operational data into clear action.";
+const homepageDescription = "Rajat Debnath — AI Engineer focused on building practical AI systems, workflow automation, and business intelligence around real operational problems.";
 
 export const metadata: Metadata = createPageMetadata({ title: "AI Engineer", description: homepageDescription, path: "/" });
 
@@ -25,19 +25,19 @@ export default function Home() {
         </h1>
         <div className="mt-5 space-y-4 text-sm sm:text-[0.9375rem] leading-relaxed">
           <p className="text-[var(--foreground)]">
-            I am an <span className="inline-pill">AI Engineer</span> based in Agartala, Tripura. I build <span className="inline-pill">AI products</span>, <span className="inline-pill">software</span>, <span className="inline-pill">websites</span> and <span className="inline-pill">automations</span> that turn operational data into clear action.
+            Most businesses don&apos;t need more technology — they need better ways to get work done. As an <span className="inline-pill">AI Engineer</span> based in Agartala, Tripura, I explore how AI solves real operational problems through practical <span className="inline-pill">AI systems</span>, <span className="inline-pill">workflow automation</span>, and <span className="inline-pill">business intelligence</span>.
           </p>
           <p className="text-[var(--muted)]">
-            My path started in software development, where I built a reusable component library at <span className="font-medium text-[var(--foreground)]">Yupcha</span>. I later worked with industrial smart-meter data at <span className="font-medium text-[var(--foreground)]">Techno Electric &amp; Engineering Co. Ltd.</span>, focusing on processing, analysis, and reliable operational reporting.
+            My approach is simple: understand the business requirement first, find where technology creates measurable value, reduce repetitive manual work across disconnected processes, and turn operational data into clear decisions.
           </p>
           <p className="text-[var(--muted)]">
-            Today, I work with <span className="font-medium text-[var(--foreground)]">Kyma AI Innovations</span>, contributing to production-oriented AI products, RAG pipelines, SaaS development, integration, and deployment.
+            I started in software development at <span className="font-medium text-[var(--foreground)]">Yupcha</span>, later worked on industrial smart-meter data processing and operational reporting at <span className="font-medium text-[var(--foreground)]">Techno Electric &amp; Engineering Co. Ltd.</span>, and now build production AI products as an AI Engineer at <span className="font-medium text-[var(--foreground)]">Kyma AI Innovations</span>. Alongside this, I build technology-driven businesses and explore where applied AI creates real commercial value.
           </p>
           <p className="text-[var(--muted)]">
-            I am especially interested in the full journey from raw data to a dependable system: understanding the context, designing the pipeline, connecting models to software, and making the result useful to people.
+            I share what I build, explore, and learn in public — spanning AI agents, operational intelligence, emerging business opportunities, and occasional experiments in areas like computer vision and edge AI.
           </p>
           <p className="text-[var(--muted)]">
-            I write about production AI, data infrastructure, automation, and the engineering lessons I am learning along the way.
+            Always happy to connect, exchange ideas, and explore what we can build together.
           </p>
         </div>
         <div className="mt-8 flex items-center gap-3">

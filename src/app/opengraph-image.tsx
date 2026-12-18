@@ -12,7 +12,7 @@ export const size = {
 };
 export const contentType = "image/png";
 
-const tags = ["RAG Knowledge Engines", "AI SaaS Products", "Workflow Automation"];
+const tags = ["AI Systems", "Workflow Automation", "Business Intelligence"];
 
 export default async function OpenGraphImage() {
   const imageBuffer = await readFile(path.join(process.cwd(), "public", "images", "rajat-og.jpg"));

@@ -4,20 +4,20 @@ import type { ResumeContent } from "@/types/resume";
 // supplied on 2026-09-17. Keep claims aligned with that source.
 export const resumeContent: ResumeContent = {
   about: [
-    "I am Rajat Debnath, an AI Engineer based in Agartala, Tripura, India. I build the systems around artificial intelligence: data pipelines, integrations, automation, deployment workflows, and the infrastructure that turns operational data into decisions. My focus is not limited to training a model in a notebook. I am interested in the full path from raw data and business context to a dependable product that people can use.",
-    "My engineering path began in software development. During a remote internship with Yupcha, I designed and built a reusable component library that was published as an npm package. That work took me through design, testing, versioning, deployment, and team integration. It gave me an early appreciation for shared infrastructure and maintainable systems instead of isolated features.",
-    "I later joined Techno Electric & Engineering Co. Ltd. as a Graduate Engineer Trainee and worked on a smart meter project. My responsibilities centered on data handling, analysis, processing, and operational reporting. Working close to industrial data exposed the practical importance of data quality, reporting reliability, and analysis at scale. It also strengthened my interest in the systems behind predictive maintenance, anomaly detection, and operational intelligence.",
-    "I am currently an AI Engineer with Kyma AI Innovations. My work includes production-oriented AI products, RAG pipelines, AI systems such as EduRAG, SaaS product development, and the infrastructure connecting prototypes to launch. Across these roles, the recurring theme has been building reliable paths between data, software, models, and users.",
-    "My technical interests include machine learning, Python, system architecture, AI infrastructure, data pipelines, RAG systems, MLOps, automation, and industrial AI. I am completing a Bachelor of Technology in Electrical Engineering at the National Institute of Technology Agartala, with the program spanning 2022 to 2026. Alongside engineering work, I managed and published daily opportunity updates through the NSP community, helping maintain an active network of more than 3,500 students and alumni. I use this portfolio to document what I build, explain how systems work, and connect with teams working on meaningful data and automation problems.",
+    "Most businesses don't need more technology. They need better ways to get work done. I am Rajat Debnath, an AI Engineer based in Agartala, Tripura, India, focused on exploring how AI solves real operational problems — from building practical AI systems and automating disconnected workflows to turning operational data into useful insights for better decisions.",
+    "My approach starts with understanding the business problem first, identifying where technology actually creates value, and building dependable systems that work reliably in practice rather than stopping at a prototype or notebook.",
+    "My engineering path began in software development during a remote internship with Yupcha, where I designed and built a reusable component library published as an npm package. I later joined Techno Electric & Engineering Co. Ltd. as a Graduate Engineer Trainee working on industrial smart-meter data processing, analysis, and operational reporting.",
+    "I now work as an AI Engineer with Kyma AI Innovations, building production AI products, RAG pipelines, SaaS workflows, and the infrastructure connecting models to real users. Alongside engineering roles, I work on building technology-driven businesses and exploring opportunities where AI can create commercial value.",
+    "I am completing a Bachelor of Technology in Electrical Engineering at the National Institute of Technology Agartala (2022–2026) and previously ran daily career opportunity updates for 3,500+ students and alumni through the NSP community. I document what I build, share business and AI insights, and occasionally experiment with emerging technologies like agents, computer vision, and edge AI.",
   ],
-  summary: "AI Engineer building AI products, software, websites and automations that turn operational data into clear action.",
-  positioning: "Production-oriented AI systems, data infrastructure, and automation for operational environments.",
+  summary: "AI Engineer focused on building practical AI systems, workflow automation, and business intelligence from real operational problems.",
+  positioning: "Building AI Systems | Business Growth & Operations | AI Implementation | Workflow Automation | Business Intelligence.",
   capabilityFocus: [
-    { area: "AI systems", description: "RAG pipelines, machine learning workflows, AI product integration, and production-oriented delivery." },
-    { area: "Data infrastructure", description: "Data handling, processing, reporting, pipelines, and decision-ready operational data." },
-    { area: "Software engineering", description: "Python, reusable components, testing, versioning, deployment, and integration patterns." },
-    { area: "Industrial AI", description: "Predictive maintenance, anomaly detection, automation, and operational intelligence." },
-    { area: "System architecture", description: "Connecting data, applications, models, infrastructure, and users through maintainable boundaries." },
+    { area: "AI Systems & Implementation", description: "Building practical RAG pipelines, intelligent assistants, and production AI systems anchored to real business requirements." },
+    { area: "Workflow Automation", description: "Reducing repetitive manual work and connecting disconnected processes across software and operations." },
+    { area: "Business Intelligence & Data", description: "Turning raw operational and industrial data into reliable reporting and decision-ready insights." },
+    { area: "Production Software Engineering", description: "Python, TypeScript, reusable architectures, testing, deployment, and maintainable system boundaries." },
+    { area: "Technology Exploration", description: "Researching business bottlenecks, AI product experiments, and emerging areas including agents, computer vision, and edge AI." },
   ],
   experience: [
     {

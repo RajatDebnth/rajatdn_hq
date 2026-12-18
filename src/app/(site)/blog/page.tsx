@@ -8,7 +8,7 @@ import { getPublishedArticles } from "@/lib/content/blog";
 import { createPageMetadata } from "@/lib/metadata/create-page-metadata";
 import { createBreadcrumbStructuredData, createWebPageStructuredData } from "@/lib/seo/structured-data";
 
-const description = "Short technical breakdowns, behind-the-scenes engineering notes, and practical AI case studies for businesses.";
+const description = "Notes from building in public: practical AI systems, workflow automation, business intelligence, and technology opportunities worth exploring.";
 const baseMetadata = createPageMetadata({ title: "Blogs", description, path: "/blog" });
 export const metadata: Metadata = { ...baseMetadata, alternates: { ...baseMetadata.alternates, types: { "application/rss+xml": [{ url: "/rss.xml", title: "Rajat Debnath — Blog RSS" }] } } };
 
@@ -23,7 +23,7 @@ export default function BlogPage() {
     <Container className="reading-width py-12 sm:py-16">
       <header>
         <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-[var(--foreground)]">Blogs({articles.length})</h1>
-        <p className="mt-2 text-sm sm:text-[0.9375rem] text-[var(--muted)] leading-relaxed">Five-minute technical breakdowns, behind-the-scenes engineering notes, and practical AI case studies focused on what businesses need to understand and apply.</p>
+        <p className="mt-2 text-sm sm:text-[0.9375rem] text-[var(--muted)] leading-relaxed">Notes from building in public: practical AI systems, workflow automation, business intelligence, and technology opportunities worth exploring.</p>
       </header>
 
       {articles.length ? (

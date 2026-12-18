@@ -9,7 +9,7 @@ import { createPageMetadata } from "@/lib/metadata/create-page-metadata";
 import { createBreadcrumbStructuredData, createWebPageStructuredData } from "@/lib/seo/structured-data";
 
 const description =
-  "Showcase of AI products, production RAG pipelines, data infrastructure, and software systems engineered by Rajat Debnath.";
+  "Showcase of practical AI systems, RAG pipelines, workflow automations, and software projects built and explored by Rajat Debnath.";
 
 export const metadata: Metadata = createPageMetadata({
   title: "My Works",
@@ -46,16 +46,16 @@ export default function WorksPage() {
         >
           <div className="max-w-xl">
             <span className="font-mono text-[0.625rem] sm:text-xs font-semibold uppercase tracking-wider text-[var(--muted)]">
-              Let&apos;s Build Together
+              Connect &amp; Exchange Ideas
             </span>
             <h2
               className="mt-1 text-base sm:text-lg font-bold tracking-tight text-[var(--foreground)]"
               id="cta-heading"
             >
-              Have a project or AI system in mind?
+              Exploring what we can build together
             </h2>
             <p className="mt-1 text-xs sm:text-sm leading-relaxed text-[var(--muted)]">
-              I build AI products, software, websites and automations. Reach out directly through your preferred channel.
+              Always happy to connect, exchange ideas around AI systems and operational intelligence, and share notes on what I&apos;m building.
             </p>
           </div>
 

@@ -31,7 +31,7 @@ export default function Home() {
             My approach is simple: understand the business requirement first, find where technology creates measurable value, reduce repetitive manual work across disconnected processes, and turn operational data into clear decisions.
           </p>
           <p className="text-[var(--muted)]">
-            I started in software development at <span className="font-medium text-[var(--foreground)]">Yupcha</span>, later worked on industrial smart-meter data processing and operational reporting at <span className="font-medium text-[var(--foreground)]">Techno Electric &amp; Engineering Co. Ltd.</span>, and now build production AI products as an AI Engineer at <span className="font-medium text-[var(--foreground)]">Kyma AI Innovations</span>. Alongside this, I build technology-driven businesses and explore where applied AI creates real commercial value.
+            I started in software development at <span className="font-medium text-[var(--foreground)]">Yupcha</span>, later worked on industrial smart-meter data processing and operational reporting at <span className="font-medium text-[var(--foreground)]">Techno Electric &amp; Engineering Co. Ltd.</span>, and built production AI products as an AI Engineer at <span className="font-medium text-[var(--foreground)]">Kyma AI Innovations</span>. Alongside this, I integrate AI systems in businesses and explore where applied AI creates real commercial value.
           </p>
           <p className="text-[var(--muted)]">
             I share what I build, explore, and learn in public — spanning AI agents, operational intelligence, emerging business opportunities, and occasional experiments in areas like computer vision and edge AI.

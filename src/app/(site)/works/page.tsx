@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 import { JsonLd } from "@/components/seo/json-ld";
+import { Container } from "@/components/ui/container";
 import { GitHubIcon, LinkedInIcon, MailIcon, PhoneIcon } from "@/components/ui/icons";
 import { WorksShowcase } from "@/components/works/works-showcase";
 import { siteConfig } from "@/config/site";
@@ -34,8 +35,16 @@ export default function WorksPage() {
         ])}
       />
 
-      <main className="mx-auto max-w-[960px] px-4 sm:px-6 py-10 sm:py-14">
-        {/* Gallery with Tabs and 3 images in a row with hover title overlay */}
+      <Container className="reading-width py-12 sm:py-16">
+        <header>
+          <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-[var(--foreground)]">
+            Works
+          </h1>
+          <p className="mt-2 text-sm sm:text-[0.9375rem] text-[var(--muted)] leading-relaxed">
+            Selected AI systems, RAG pipelines, workflows, and software tools I have built.
+          </p>
+        </header>
+
         <WorksShowcase />
 
         {/* Converting CTA Section */}
@@ -111,7 +120,7 @@ export default function WorksPage() {
             View full professional experiences →
           </Link>
         </div>
-      </main>
+      </Container>
     </>
   );
 }

@@ -36,6 +36,7 @@ export type WorkItem = {
   title: string;
   category: WorkCategory;
   subtitle: string;
+  shortDescription?: string;
   link: string;
   linkType?: WorkLinkType;
   image?: string;
